@@ -1474,6 +1474,14 @@ footer .pets-footer {
     object-position: 78% center;
 }
 
+/* ---------- ENQUADRAMENTO DA FOTO 10 ---------- */
+/* Única foto deitada do carrossel. Na moldura 4/5 sobra só uns 2/3 da largura,
+   e o casal fica à direita do centro. 75% deixa os dois rostos no meio sem
+   cortar o braço dele nem as costas dela. */
+.photo-slide img[src*="vane-ali10"] {
+    object-position: 75% center;
+}
+
 /* ---------- AJUSTES PARA A THE SEASONS ---------- */
 /* Serifada de alto contraste: as hastes finas somem em corpo pequeno. Um pouco
    de tracking e de entrelinha devolve a legibilidade sem mexer nos tamanhos que
